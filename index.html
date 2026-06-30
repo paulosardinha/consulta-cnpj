@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta CNPJ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card__header">
+      <span class="card__icon">🏢</span>
+      <h1>Consulta CNPJ</h1>
+      <p class="card__subtitle">Digite um CNPJ e consulte os dados da empresa.</p>
+    </header>
+
+    <form id="form" class="search" autocomplete="off">
+      <input
+        type="text"
+        id="cnpj"
+        class="search__input"
+        placeholder="Ex: 00.000.000/0001-00"
+        inputmode="numeric"
+        maxlength="18"
+        aria-label="CNPJ"
+      >
+      <button type="submit" id="btn" class="search__button">Buscar</button>
+    </form>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <section id="result" class="result" hidden>
+      <div class="result__row"><span>Razão Social</span><strong id="r-razao">—</strong></div>
+      <div class="result__row"><span>Nome Fantasia</span><strong id="r-fantasia">—</strong></div>
+      <div class="result__row"><span>CNPJ</span><strong id="r-cnpj">—</strong></div>
+      <div class="result__row"><span>Situação</span><strong id="r-situacao">—</strong></div>
+      <div class="result__row"><span>Início Atividade</span><strong id="r-inicio">—</strong></div>
+      <div class="result__row"><span>Atividade</span><strong id="r-atividade">—</strong></div>
+      <div class="result__row"><span>Endereço</span><strong id="r-endereco">—</strong></div>
+      <div class="result__row"><span>Telefone</span><strong id="r-telefone">—</strong></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    Desenvolvido por <a href="https://github.com/paulosardinha" target="_blank" rel="noopener">Paulo Sardinha</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
